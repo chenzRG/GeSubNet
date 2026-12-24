@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gesubnet"
+version = "1.2.0"
+description = "Train GeSubNet to infer subtype-specific gene networks"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "pandas>=2", "torch>=2.6"]
+
+[project.scripts]
+gesubnet = "gesubnet.cli:main"
+
+[project.urls]
+Repository = "https://github.com/yangziwei96/GeSubNet"
+Paper = "https://arxiv.org/abs/2410.13178"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["gesubnet", "gesubnet.*"]
+namespaces = false
+
+[tool.setuptools.package-data]
+gesubnet = ["datasets/*.zip"]

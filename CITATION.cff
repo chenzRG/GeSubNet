@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use GeSubNet, please cite the ICLR 2025 paper."
+title: GeSubNet
+repository-code: "https://github.com/yangziwei96/GeSubNet"
+authors:
+  - {family-names: Yang, given-names: Ziwei}
+  - {family-names: Chen, given-names: Zheng}
+  - {family-names: Liu, given-names: Xin}
+  - {family-names: Kotoge, given-names: Rikuto}
+  - {family-names: Chen, given-names: Peng}
+  - {family-names: Matsubara, given-names: Yasuko}
+  - {family-names: Sakurai, given-names: Yasushi}
+  - {family-names: Sun, given-names: Jimeng}
+preferred-citation:
+  type: conference-paper
+  title: "GeSubNet: Gene Interaction Inference for Disease Subtype Network Generation"
+  conference:
+    name: The Thirteenth International Conference on Learning Representations
+  year: 2025
+  url: "https://arxiv.org/abs/2410.13178"
+  authors:
+    - {family-names: Yang, given-names: Ziwei}
+    - {family-names: Chen, given-names: Zheng}
+    - {family-names: Liu, given-names: Xin}
+    - {family-names: Kotoge, given-names: Rikuto}
+    - {family-names: Chen, given-names: Peng}
+    - {family-names: Matsubara, given-names: Yasuko}
+    - {family-names: Sakurai, given-names: Yasushi}
+    - {family-names: Sun, given-names: Jimeng}
